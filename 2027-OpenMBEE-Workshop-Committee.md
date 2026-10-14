@@ -6,7 +6,7 @@
 | **Hackathon Coordinator** | Michael Zargham | | | |
 | **Hackathon Coordinator** | Jason Han | | | |
 | **Speaker Coordinator** | *TBD* | | | |
-| **Website & Communications Coordinator** | *TBD* | | | |
+| **Website & Communications Coordinator** | Ilan Ben-Meir | | | |
 | **Registration Chair** | *TBD* | | | |
 | **Hospitality Chair** | *TBD* | | | |
 
