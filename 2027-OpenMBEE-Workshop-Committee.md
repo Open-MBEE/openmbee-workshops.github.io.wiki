@@ -2,12 +2,16 @@
 
 | Position | Name | Email | Phone | Affiliation |
 |----------|------|-------|-------|-------------|
-| **Workshop Facilitator** | Heidi Davidz | | | |
+| **Chairs** | Chris Delp and Michael Zargham | | | |
+| **Workshop Planning Facilitator** | Furf | | | |
+| **INCOSE Liason** | Heidi Davidz | | | |
+| **Numfocus Liason** | Zargham | | | | 
 | **Hackathon Coordinator** | Michael Zargham | | | |
 | **Hackathon Coordinator** | Jason Han | | | |
 | **Speaker Coordinator** | *TBD* | | | |
-| **Website & Communications Coordinator** | Ilan Ben-Meir | | | |
-| **Registration Chair** | *TBD* | | | |
+| **Website** | Ilan Ben-Meir | | | |
+| **Communications Coordinator** | Ilan Ben-Meir | | | |
+| **Registration Chair** | Alisa | | | |
 | **Hospitality Chair** | *TBD* | | | |
 
 ## Links
