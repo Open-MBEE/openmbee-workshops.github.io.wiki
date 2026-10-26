@@ -8,7 +8,7 @@
 | **Numfocus Liason** | Zargham | | | | 
 | **Hackathon Coordinator** | Michael Zargham | | | |
 | **Hackathon Coordinator** | Jason Han | | | |
-| **Speaker Coordinator** | *TBD* | | | |
+| **Speaker Coordinator** | Robert Karban | | | |
 | **Website** | Rohan | | | |
 | **Communications Coordinator** | Ilan Ben-Meir | | | |
 | **Registration Chair** | Alisa | | | |
