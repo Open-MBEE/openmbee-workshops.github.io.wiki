@@ -17,7 +17,6 @@ OpenSysML industrial applications
  - JPL
  - Boeing
  - Honeywell
- - Epsilon
  - DLR
 
 OpenSysML commercial integrations
