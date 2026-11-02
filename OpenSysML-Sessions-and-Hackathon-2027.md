@@ -24,7 +24,7 @@ At the end of your Day 2 Check In, post an update on [OpenMBEE Slack](TBD)
 
 Solidify what you wish to showcase in Day 3
 
-## Day 3 - Jul 20, 2023 @ 1:45pm-3:10pm PST / 10:45am-12:10pm HST
+## Day 3 - TBD
 [🔗 meeting link](TBD) 
 
 The purpose of Day 3 is to present the work completed during the Hackathon 
