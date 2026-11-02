@@ -18,17 +18,40 @@ OpenSysML industrial applications
  - Boeing
  - Honeywell
  - Epsilon
+ - DLR
 
 OpenSysML commercial integrations
  - LieberLieber
 
+Recepetion
+
 Keynotes
 
-## Draft Scheduled Agenda
+# Draft Scheduled Agenda
+## OpenMBEE@INCOSE IW, Torrance
+### Saturday
 |Time|Title|Who|What|
 | --- | --- | --- | --- |
 |TBD:00 - TBD:10|Welcome|Who|What|
 |TBD:10 - TBD:00||
 
+### Monday
+|Time|Title|Who|What|
+| --- | --- | --- | --- |
+|TBD:00 - TBD:10|Welcome|Who|What|
+|TBD:10 - TBD:00||
+
+## OpenMBEE@CALTECH, Pasadena
+### Wednesday
+|Time|Title|Who|What|
+| --- | --- | --- | --- |
+|TBD:00 - TBD:10|Welcome|Who|What|
+|TBD:10 - TBD:00||
+
+### Thursday
+|Time|Title|Who|What|
+| --- | --- | --- | --- |
+|TBD:00 - TBD:10|Welcome|Who|What|
+|TBD:10 - TBD:00||
 
 
