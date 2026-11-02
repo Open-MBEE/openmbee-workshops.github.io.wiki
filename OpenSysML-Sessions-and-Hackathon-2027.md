@@ -14,7 +14,7 @@ The goals of the first workshop will be to:
 
 ### Welcome and introduction
 
-- OpenMBEE Enhancement Proposal (OEP) review
+- Introduction of topics
 - Overview of resources, infrastructure, and information for each track
 
 ## Day 2 - Hands-on Project Work - TBD 
