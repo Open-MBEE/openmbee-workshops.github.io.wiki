@@ -33,7 +33,6 @@ The 2027 workshop program will explore:
 
 ## Program and Planning
 
-- **[Program 2027](Program-2027)** — Proposed agenda, topics, and sessions; subject to change
 - **[2027 OpenMBEE Workshop Committee](2027-OpenMBEE-Workshop-Committee)** — Planning and organizing committee
 - **[INCOSE IW 2027 OpenMBEE Workshop](INCOSE-IW-2027-OpenMBEE-Workshop)** — INCOSE IW-related activities and updates
 - **[OpenMBEE Workshop 2027](OpenMBEE-Workshop-2027)** — Caltech workshop information and updates
