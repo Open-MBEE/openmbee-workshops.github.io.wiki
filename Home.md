@@ -43,6 +43,34 @@ The 2027 workshop program will explore:
 
 Interested in presenting, demonstrating a tool, contributing a modeling example, or joining an OpenSysML activity? Follow this wiki for updates. Information on participation, proposals, and registration will be added when available.
 
+## Workshop Media & Community Coverage
+
+### OpenDaily: OpenMBEE & OpenSysML
+
+**Proposed daily podcast coverage — planning in progress**
+
+The MBSE Podcast is exploring the possibility of covering the 2027 OpenMBEE and OpenSysML workshops remotely through short daily interviews with workshop participants.
+
+The proposed format would include:
+
+- **Daily workshop highlights** — Short reports covering important sessions, demonstrations, and discussions.
+- **Participant interviews** — Conversations with speakers, organizers, contributors, and attendees.
+- **OpenSysML updates** — News about open-source SysML v2 technologies, demonstrations, and community developments.
+- **Community perspectives** — Insights from practitioners and developers on the future of open-source MBSE.
+
+Although the podcast hosts will not attend in person, remote interviews could provide a way to share workshop activities with the broader systems engineering community.
+
+**Status:** Proposed; subject to host availability, participant coordination, and detailed planning.
+
+### OpenSource, OpenMic: OpenMBEE & OpenSysML
+
+A proposed special podcast format featuring conversations about open-source systems engineering, OpenMBEE, OpenSysML, and SysML v2.
+
+Potential topics include community projects, technical innovations, practical applications, and opportunities for collaboration.
+
+**Status:** Concept under consideration.
+
+
 ## Useful Links
 
 - [OpenMBEE](https://www.openmbee.org/)
