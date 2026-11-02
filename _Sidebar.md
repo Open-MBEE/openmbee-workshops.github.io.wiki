@@ -24,3 +24,4 @@
 - [OpenSysML](https://opensysml.org/)
 - [Open-MBEE GitHub](https://github.com/Open-MBEE)
 - [Workshop Website](https://workshops.openmbee.org/)
+- [Donate to OpenMBEE](https://numfocus.org/donate-to-openmbee)
