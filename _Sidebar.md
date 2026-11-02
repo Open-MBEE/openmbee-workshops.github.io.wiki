@@ -14,6 +14,11 @@
 - [Program 2027](Program-2027)
 - [Workshop Committee 2027](2027-OpenMBEE-Workshop-Committee)
 
+## Past Workshops
+- [2026](https://openmbee.atlassian.net/wiki/x/AQDJag)
+- [2025](https://openmbee.atlassian.net/wiki/x/AgCQRg)
+- [2024](https://openmbee.atlassian.net/wiki/x/AYB6Kg)
+
 ## Community & Resources
 
 - [OpenMBEE](https://www.openmbee.org/)
