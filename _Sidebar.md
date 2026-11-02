@@ -11,7 +11,6 @@
 
 *Program & Organization*
 
-- [Program 2027](Program-2027)
 - [Workshop Committee 2027](2027-OpenMBEE-Workshop-Committee)
 
 ## Past Workshops
