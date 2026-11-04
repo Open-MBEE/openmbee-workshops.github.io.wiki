@@ -8,8 +8,6 @@ The workshops bring together systems engineers, researchers, tool developers, an
 
 > **Planning in progress:** Programs, speakers, session details, registration information, and hands-on activities will be updated as they are confirmed.
 
-## Upcoming Workshops
-
 | Event | Dates | Location | Details |
 | --- | --- | --- | --- |
 | **[OpenMBEE at INCOSE IW 2027](INCOSE-IW-2027-OpenMBEE-Workshop)** | January 30 – February 2, 2027 (INCOSE IW dates; OpenMBEE session times TBD) | Torrance, California | Workshop activities and community discussions; details to come |
