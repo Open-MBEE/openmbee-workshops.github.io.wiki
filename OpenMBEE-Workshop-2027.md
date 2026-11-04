@@ -31,8 +31,8 @@
 |11:00 - 11:40|2. TBA|CALTECH||
 |11:40 - 12:30|3. TBA|CALTECH||
 |12:30 - 13:30|Lunch|CALTECH||
-|13:30 - 14:30|Fish Bowl Community Activity||CALTECH||
+|13:30 - 14:30|Fish Bowl Community Activity|CALTECH|The Fishbowl Discussion is an interactive discussion format that encourages direct exchange between participants while allowing the broader audience to actively join the conversation.|
 |14:30 - 15:10|4. TBA|CALTECH||
-|15:10 - 15:30|Networking Break||CALTECH||
+|15:10 - 15:30|Networking Break|CALTECH||
 |15:30 - 16:10|Hackathon Outbrief|CALTECH||
 |16:10 - 16:30|Wrap-up|CALTECH||
