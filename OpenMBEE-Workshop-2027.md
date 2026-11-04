@@ -10,9 +10,9 @@
 |9:00 - 9:15|Welcome|CALTECH||
 |9:15 - 10:00|Keynote by Ed Seidewitz, Model Driven Solution |CALTECH||
 |10:00 - 10:40|1. TBA|CALTECH||
-|10:40 - 11:00|Networking Break||CALTECH||
+|10:40 - 11:00|Networking Break|CALTECH||
 |11:00 - 11:40|2. TBA|CALTECH||
-|11:40 - 12:30|3. TBA|CALTECH||
+|11:40 - 12:30|Open Space and Hackathon Kick Off|CALTECH||
 |12:30 - 13:30|Lunch|CALTECH||
 |13:30 - 14:30|Open Space Community Activity|CALTECH|A participant-driven workshop format in which attendees propose topics, organize discussions, and collaboratively explore subjects that matter to the community.|
 |14:30 - 15:00|Open Space Outbrief|CALTECH|Outbrief from the breakout groups|
@@ -34,5 +34,5 @@
 |13:30 - 14:30|Fish Bowl Community Activity||CALTECH||
 |14:30 - 15:10|4. TBA|CALTECH||
 |15:10 - 15:30|Networking Break||CALTECH||
-|15:30 - 16:10|5. TBA|CALTECH||
+|15:30 - 16:10|Hackathon Outbrief|CALTECH||
 |16:10 - 16:30|Wrap-up|CALTECH||
