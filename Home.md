@@ -145,6 +145,7 @@ Potential topics include community projects, technical innovations, practical ap
 
 ## Useful Links
 
+- [Donate to OpenMNBEE](https://numfocus.org/donate-to-openmbee)
 - [OpenMBEE](https://www.openmbee.org/)
 - [OpenSysML](https://opensysml.org/)
 - [Open-MBEE on GitHub](https://github.com/Open-MBEE)
