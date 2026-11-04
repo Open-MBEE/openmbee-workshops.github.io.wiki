@@ -22,7 +22,7 @@
 
 
 ## Friday, Feb 5
-|Time|Event||Location|Description|
+|Time|Event|Location|Description|
 |---|---|---|---|
 |9:00 - 9:15|Welcome||CALTECH||
 |9:15 - 10:00|Keynote by Adam Wade, Los Alamos National Labs |THE INTEGRATOR, NOT THE EXPERT, From Oppenheimer to Digital Engineering: Systems-Thinking Principles , A Systems Engineering Leadership Case Study.|CALTECH|Modern technical programs frequently fail not from inadequate component expertise but from poor integration
