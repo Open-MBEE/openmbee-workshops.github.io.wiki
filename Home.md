@@ -39,6 +39,12 @@ The 2027 workshop program will explore:
 
 Interested in presenting, demonstrating a tool, contributing a modeling example, or joining an OpenSysML activity? Follow this wiki for updates. Information on participation, proposals, and registration will be added when available.
 
+- [Speaker Registration](to be published)
+- [IW Participant Registration - Part 1](to be published)
+- [CALTECH Participant Registration - Part 2](to be published)
+- [JPL reception Registration](to be published)
+
+
 ## Community Activities & Interactive Discussions
 
 Beyond presentations and technical demonstrations, the OpenMBEE and OpenSysML workshops will feature interactive community activities designed to encourage open dialogue, collaboration, and active participation.
