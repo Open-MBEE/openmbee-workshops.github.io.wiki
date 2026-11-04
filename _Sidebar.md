@@ -7,7 +7,7 @@
 
 - [INCOSE IW 2027](INCOSE-IW-2027-OpenMBEE-Workshop)
 - [OpenMBEE Workshop 2027 at Caltech](OpenMBEE-Workshop-2027)
-- [OpenSysML Sessions & Hackathon 2027](OpenSysML-Sessions-and-Hackathon-2027)
+- [OpenSysML Sessions & Hackathon 2027](OpenSysML-Hackathon-2027)
 
 *Program & Organization*
 
