@@ -13,7 +13,7 @@
 |10:00 - 10:40|1. TBA|CALTECH||
 |10:40 - 11:00|Networking Break|CALTECH||
 |11:00 - 11:40|2. TBA|CALTECH||
-|11:40 - 12:30|Open Space and Hackathon Kick Off|CALTECH||
+|11:40 - 12:30|Open Space and [Hackathon Kick Off](OpenSysML-Sessions-and-Hackathon-2027)|CALTECH||
 |12:30 - 13:30|Lunch|CALTECH||
 |13:30 - 14:30|Open Space Community Activity|CALTECH|A participant-driven workshop format in which attendees propose topics, organize discussions, and collaboratively explore subjects that matter to the community.|
 |14:30 - 15:00|Open Space Outbrief|CALTECH|Outbrief from the breakout groups|
