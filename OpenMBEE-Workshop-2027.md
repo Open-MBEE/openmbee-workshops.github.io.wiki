@@ -34,5 +34,5 @@
 |13:30 - 14:30|Fish Bowl Community Activity||CALTECH||
 |14:30 - 15:10|4. TBA|CALTECH||
 |15:10 - 15:30|Networking Break||CALTECH||
-|15:30 - 16:10|4. TBA|CALTECH||
+|15:30 - 16:10|5. TBA|CALTECH||
 |16:10 - 16:30|Wrap-up|CALTECH||
