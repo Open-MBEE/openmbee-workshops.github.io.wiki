@@ -17,14 +17,14 @@ The goals of the first workshop will be to:
 - Introduction of topics
 - Overview of resources, infrastructure, and information for each track
 
-## Day 2 - Hands-on Project Work - TBD 
+## Day 1/2 - Hands-on Project Work - TBD 
 Check In Sessions are designated to facilitate hands on work and answering questions
 
 At the end of your Day 2 Check In, post an update on [OpenMBEE Slack](TBD)
 
 Solidify what you wish to showcase in Day 3
 
-## Day 3 - TBD
+## Day 2 - TBD
 [🔗 meeting link](TBD) 
 
 The purpose of Day 3 is to present the work completed during the Hackathon 
