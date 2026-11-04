@@ -34,9 +34,6 @@ The 2027 workshop program will explore:
 ## Program and Planning
 
 - **[2027 OpenMBEE Workshop Committee](2027-OpenMBEE-Workshop-Committee)** — Planning and organizing committee
-- **[INCOSE IW 2027 OpenMBEE Workshop](INCOSE-IW-2027-OpenMBEE-Workshop)** — INCOSE IW-related activities and updates
-- **[OpenMBEE Workshop 2027](OpenMBEE-Workshop-2027)** — Caltech workshop information and updates
-- **[OpenSysML Sessions & Hackathon](OpenSysML-Sessions-and-Hackathon-2027)** — Technical sessions, contributor activities, and proposed hackathon
 
 ## Participate
 
