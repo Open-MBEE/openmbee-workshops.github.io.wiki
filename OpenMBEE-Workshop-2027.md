@@ -2,7 +2,7 @@
 |Time|Event|Location|Description|
 |---|---|---|---|
 |6:00-8:00 PM PST | Reception| JPL Van Karman||
-|6:30-7:15 PM PST| Keynote by Nicholas LeGrand, Director for Systems Engineering Modernization (SE MOD), OUSW(R&E) / ASW(MC) / DASW(MDJO)|JPL Van Karman||
+|6:30-7:15 PM PST| Keynote by Nicholas LeGrand, Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering|JPL Van Karman||
 
 ## Thursday, Feb 4
 |Time|Event|Location|Description|
