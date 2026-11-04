@@ -2,10 +2,11 @@
 |Time|Event|Location|Description|
 |---|---|---|---|
 |6:00-8:00 PM PST | Reception| JPL Van Karman||
-|6:30-7:15 PM PST| Keynote by Nicholas LeGrand, Director for Systems Engineering Modernization (SE MOD), OUSW(R&E) / ASW(MC) / DASW(MDJO)||
+|6:30-7:15 PM PST| Keynote by Nicholas LeGrand, Director for Systems Engineering Modernization (SE MOD), OUSW(R&E) / ASW(MC) / DASW(MDJO)|JPL Van Karman||
 
 ## Thursday, Feb 4
 |Time|Event|Location|Description|
+|---|---|---|---|
 |9:00 - 9:15|Welcome||CALTECH||
 |9:15 - 10:00|Keynote by Ed Seidewitz, Model Driven Solution |CALTECH||
 |10:00 - 10:40|1. TBA|CALTECH||
