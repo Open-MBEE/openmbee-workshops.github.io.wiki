@@ -14,7 +14,7 @@ The workshops bring together systems engineers, researchers, tool developers, an
 | --- | --- | --- | --- |
 | **[OpenMBEE at INCOSE IW 2027](INCOSE-IW-2027-OpenMBEE-Workshop)** | January 30 – February 2, 2027 (INCOSE IW dates; OpenMBEE session times TBD) | Torrance, California | Workshop activities and community discussions; details to come |
 | **[OpenMBEE Workshop 2027 at Caltech](OpenMBEE-Workshop-2027)** | February 3–5, 2027 | Caltech, Pasadena, California | Talks, demos, discussions, and modeling activities |
-| **[OpenSysML Sessions & Hackathon 2027](OpenSysML-Sessions-and-Hackathon-2027)** | February 3–5, 2027 | Caltech, Pasadena, California | Proposed technical sessions and hands-on activities; not yet a separately confirmed event |
+| **[OpenSysML Sessions & Hackathon 2027](OpenSysML-Hackathon-2027)** | February 3–5, 2027 | Caltech, Pasadena, California | Proposed technical sessions and hands-on activities; not yet a separately confirmed event |
 
 **Public event information:** [OpenMBEE Workshops website](https://workshops.openmbee.org/) · [Caltech program](https://workshops.openmbee.org/caltech-program.html)
 
