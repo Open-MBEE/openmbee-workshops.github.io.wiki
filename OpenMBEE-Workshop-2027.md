@@ -8,7 +8,7 @@
 ## Thursday, Feb 4
 |Time|Event|Location|Description|
 |---|---|---|---|
-|9:00 - 9:15|Welcome|CALTECH||
+|9:00 - 9:15|Welcome by Deborah Cannon, President of INCOSE LA Chapter|CALTECH||
 |9:15 - 10:00|Keynote by Ed Seidewitz, Model Driven Solution, OMG SysML v2 co-lead |CALTECH|The Story Behind SysML v2’s Open-Source Implementation|
 |10:00 - 10:40|1. TBA|CALTECH||
 |10:40 - 11:00|Networking Break|CALTECH||
@@ -25,7 +25,7 @@
 ## Friday, Feb 5
 |Time|Event|Location|Description|
 |---|---|---|---|
-|9:00 - 9:15|Welcome|CALTECH||
+|9:00 - 9:15|Welcome by Zargham, representing NumFOCUS|CALTECH||
 |9:15 - 10:00|Keynote by Adam Wade, Systems Engineering Technical Lead, Los Alamos National Labs |CALTECH|THE INTEGRATOR, NOT THE EXPERT, From Oppenheimer to Digital Engineering: Systems-Thinking Principles , A Systems Engineering Leadership Case Study. Modern technical programs frequently fail not from inadequate component expertise but from poor integration across disciplines, organizations, and interfaces. This presentation examines General Leslie Groves' selection of J. Robert Oppenheimer to lead Los Alamos during the Manhattan Project, interpreting that decision through a systems-thinking framework.|
 |10:00 - 10:40|1. TBA|CALTECH||
 |10:40 - 11:00|Networking Break|CALTECH||
