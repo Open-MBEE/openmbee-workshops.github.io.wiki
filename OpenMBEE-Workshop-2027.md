@@ -3,7 +3,11 @@
 |Time|Event|Location|Description|
 |---|---|---|---|
 |6:00-8:00 PM PST | Reception| JPL Van Karman||
-|6:30-7:15 PM PST| Keynote by Nicholas LeGrand, Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering|JPL Van Karman|From Vision to Execution: Modernizing Systems Engineering Across the DoW|
+|6:30-7:15 PM PST| Keynote by Nicholas LeGrand, Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering|JPL Van Karman|From Vision to Execution: Modernizing Systems Engineering Across the DoW - Bio: **Nicholas LeGrand** is the Director of Systems Engineering Modernization (SE MOD) within the Office of the Assistant Secretary of War for Mission Capabilities, Multi-Domain Joint Operations. He leads Department of War-wide initiatives to advance Digital Engineering, Model-Based Systems Engineering (MBSE), and Modular Open Systems Approach (MOSA), promoting interoperability, innovation, and engineering efficiency.
+
+Previously, he led the Open Architecture & Standards Team within the U.S. Army Program Executive Office for Intelligence, Electronic Warfare & Sensors, overseeing digital engineering and open standards initiatives.
+
+Mr. LeGrand holds a bachelor’s degree in Mechanical Engineering from the University of Massachusetts Amherst.|
 
 ## Thursday, Feb 4
 |Time|Event|Location|Description|
