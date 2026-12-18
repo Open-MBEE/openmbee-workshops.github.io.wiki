@@ -28,17 +28,7 @@ Keynotes
 
 # Draft Scheduled Agenda
 ## OpenMBEE@INCOSE IW, Torrance
-### Saturday
-|Time|Title|Who|What|
-| --- | --- | --- | --- |
-|TBD:00 - TBD:10|Welcome|Who|What|
-|TBD:10 - TBD:00||
-
-### Monday
-|Time|Title|Who|What|
-| --- | --- | --- | --- |
-|TBD:00 - TBD:10|Welcome|Who|What|
-|TBD:10 - TBD:00||
+[OpenMBEE sessions at INCOSE IW](INCOSE-IW-2027-OpenMBEE-Workshop) start at 8:00 AM PST on Sunday, January 31 and Monday, February 1.
 
 ## OpenMBEE@CALTECH, Pasadena
 ### Wednesday

@@ -1,22 +1,19 @@
-# DRAFT
-## Saturday, January 30
-|Time|Event|Location|Description|
-|---|---|---|---|
-|13:00 - 13:15|Welcome|IW, Torrance||
-|13:15 - 14:00|Keynote TBA |IW, Torrance||
-|14:00 - 14:40|1. TBA|IW, Torrance||
-|14:40 - 15:00|Networking Break||IW, Torrance||
-|15:00 - 15:40|2. TBA|IW, Torrance||
-|15:40 - 16:30|3. TBA|IW, Torrance||
-|16:30 - 17:00|3. TBA|IW, Torrance||
+# Draft OpenMBEE agenda at INCOSE IW 2027
 
-## Monday, Feburary 1
-|Time|Event|Location|Description|
-|---|---|---|---|
-|13:00 - 13:15|Welcome|IW, Torrance||
-|13:15 - 14:00|Keynote TBA |IW, Torrance||
-|14:00 - 14:40|1. TBA|IW, Torrance||
-|14:40 - 15:00|Networking Break||IW, Torrance||
-|15:00 - 15:40|2. TBA|IW, Torrance||
-|15:40 - 16:30|3. TBA|IW, Torrance||
-|16:30 - 17:00|3. TBA|IW, Torrance||
+OpenMBEE sessions start at **8:00 AM PST** both mornings at the Torrance Marriott Redondo Beach in Torrance, California. INCOSE IW runs January 30–February 2.
+
+## Sunday, January 31
+
+| Time (PST) | Event |
+| --- | --- |
+| 8:00 AM | Welcome |
+| TBD | Keynotes by Nicholas LeGrand and Terry Hill |
+| TBD | Technical sessions and networking |
+
+## Monday, February 1
+
+| Time (PST) | Event |
+| --- | --- |
+| 8:00 AM | Welcome |
+| TBD | Keynotes by Ed Seidewitz and Adam Wade |
+| TBD | Technical sessions and networking |
