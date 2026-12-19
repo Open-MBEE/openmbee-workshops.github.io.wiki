@@ -6,7 +6,7 @@ OpenMBEE sessions start at **8:00 AM PST** both mornings at the Torrance Marriot
 
 | Time (PST) | Event |
 | --- | --- |
-| 08:00 - 09:00 | Welcome and keynotes by Nicholas LeGrand and Terry Hill |
+| 08:00 - 09:00 | Welcome and keynotes by Nicholas LeGrand and Trish Nicoli |
 | 09:00 - 10:00 | What's OpenSysML? – Status, demos and outlook |
 | 10:00 - 10:30 | Networking Break |
 | 10:30 - 11:00 | Presentation – TBA |
