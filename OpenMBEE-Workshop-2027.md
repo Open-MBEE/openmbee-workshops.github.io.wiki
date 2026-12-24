@@ -34,7 +34,7 @@
 | 15:15 - 15:45 | Presentation – TBA | | | |
 | 15:45 - 16:15 | Presentation – TBA | | | |
 | 16:15 - 16:45 | Presentation – TBA | | | |
-| 17:00 - 18:00 | Mixer & Open Space Community Activity | | A participant-driven workshop format in which attendees propose topics, organize discussions, and collaboratively explore subjects that matter to the community. | |
+| 17:00 - 18:00 | Open Space Community Activity | | A participant-driven workshop format in which attendees propose topics, organize discussions, and collaboratively explore subjects that matter to the community. | |
 
 ## Friday, Feb 5
 
